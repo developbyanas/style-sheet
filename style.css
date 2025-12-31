@@ -1,0 +1,105 @@
+.m-1 {
+    margin: 1px;
+}
+
+.m-2 {
+    margin: 2px;
+}
+
+.m-3 {
+    margin: 3px;
+}
+
+.m-4 {
+    margin: 4px;
+}
+
+.p-1 {
+    padding: 1px;
+}
+
+.p-2 {
+    padding: 2px;
+}
+
+.p-3 {
+    padding: 3px;
+}
+
+.p-4 {
+    padding: 4px;
+}
+
+.w-100 {
+    width: 100px;
+}
+
+.w-200 {
+    width: 200px;
+}
+
+.w-300 {
+    width: 300px;
+}
+
+.w-400 {
+    width: 400px;
+}
+
+.h-100 {
+    height: 100px;
+}
+
+.h-200 {
+    height: 200px;
+}
+
+.h-300 {
+    height: 300px;
+}
+
+.h-400 {
+    height: 400px;
+}
+
+.bg-black {
+    background-color: black;
+}
+
+.bg-red {
+    background-color: red;
+}
+
+.bg-bluek {
+    background-color: blue;
+}
+
+.bg-green {
+    background-color: green;
+}
+
+.f-black{
+    color: black;
+}
+.f-red{
+   color: red;
+}
+.f-blue{
+  color: blue;
+}
+.f-green{
+    color: green;
+}
+
+.fz-50{
+    font-size: 50px;
+}
+.fz-100{
+    font-size: 100px;
+}
+.fz-150{
+    font-size: 150px;
+}
+.fz-200{
+    font-size: 200px;
+}
